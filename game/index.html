@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tailwind Tithe — every ring you thread steals climb from your next leg</title>
+<meta name="description" content="A mail-pilot flight game over 6 island chains: thread 48 golden rings for tailwind gusts that tax your climb, deliver 24 mail contracts, dodge 12 crosswind fronts, land on 3 runways to refuel.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d1622; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Tailwind Tithe flight game. W and S pitch, A and D bank, Shift and Control throttle, B brake, C camera, L livery, P pause, H help. Thread golden rings for tailwind gusts that tax your climb, deliver mail contracts, land on runways to refuel."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main-tailwind-tithe.js"></script>
+</body>
+</html>
